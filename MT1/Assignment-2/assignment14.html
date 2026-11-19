@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 14 - Nested and Responsive Tables</title>
+    <style>
+        .table-wrap { max-width: 100%; overflow-x: auto; }
+        table { border-collapse: collapse; min-width: 620px; width: 100%; }
+        th, td { border: 1px solid #444; padding: 10px; text-align: left; }
+        th { background: #e5e7eb; }
+        .nested { min-width: 260px; width: 100%; }
+    </style>
+</head>
+<body>
+    <h1>Nested and Responsive Tables</h1>
+    <h2>Nested Table</h2>
+    <table>
+        <tr><th>Department</th><th>Course Details</th></tr>
+        <tr>
+            <td>Computer Science</td>
+            <td>
+                <table class="nested">
+                    <tr><th>Course</th><th>Duration</th></tr>
+                    <tr><td>B.Tech CSE</td><td>4 years</td></tr>
+                    <tr><td>M.Tech CSE</td><td>2 years</td></tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <h2>Responsive Wide Table</h2>
+    <p>On a narrow screen, scroll horizontally to view all columns.</p>
+    <div class="table-wrap" role="region" aria-label="Scrollable student records table" tabindex="0">
+        <table>
+            <tr><th>Roll No.</th><th>Name</th><th>Department</th><th>Semester</th><th>Email</th><th>Status</th></tr>
+            <tr><td>101</td><td>Aarav</td><td>CSE</td><td>1</td><td>aarav@example.com</td><td>Active</td></tr>
+            <tr><td>102</td><td>Diya</td><td>ECE</td><td>1</td><td>diya@example.com</td><td>Active</td></tr>
+            <tr><td>103</td><td>Kabir</td><td>IT</td><td>1</td><td>kabir@example.com</td><td>Active</td></tr>
+        </table>
+    </div>
+</body>
+</html>
