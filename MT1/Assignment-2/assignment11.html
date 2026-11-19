@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 11 - Accessible Webpage</title>
+    <style>
+        .skip-link { position: absolute; left: -9999px; top: 8px; background: #fff; padding: 8px; }
+        .skip-link:focus { left: 8px; z-index: 10; }
+        body { font-family: Arial, sans-serif; line-height: 1.6; }
+        a:focus, button:focus { outline: 3px solid #d97706; outline-offset: 3px; }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header><h1>Accessible Student Information Page</h1></header>
+    <nav aria-label="Main navigation">
+        <a href="#main-content">Main content</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+    <main id="main-content">
+        <h2>About Accessibility</h2>
+        <p>This page uses a declared language, meaningful headings, descriptive image text and ARIA labels.</p>
+        <img src="https://placehold.co/320x180?text=Campus"
+             alt="Illustration representing a college campus" width="320">
+        <button type="button" aria-label="Show an accessibility message"
+                onclick="document.getElementById('message').textContent='Accessibility helps everyone use the web.'">
+            Show message
+        </button>
+        <p id="message" aria-live="polite"></p>
+    </main>
+    <footer id="contact"><p>Contact: accessibility@example.com</p></footer>
+</body>
+</html>
