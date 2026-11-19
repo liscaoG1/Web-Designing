@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 13 - Timetable</title>
+    <style>
+        table { border-collapse: collapse; width: 100%; max-width: 850px; }
+        caption { font-weight: bold; padding: 10px; }
+        th, td { border: 1px solid #333; padding: 12px; text-align: center; }
+        th { background: #e5e7eb; }
+    </style>
+</head>
+<body>
+    <h1>Class Timetable</h1>
+    <table>
+        <caption>B.Tech First-Year Weekly Timetable</caption>
+        <thead>
+            <tr><th>Day</th><th>9:00–10:00</th><th>10:00–11:00</th><th>11:00–12:00</th><th>12:00–1:00</th></tr>
+        </thead>
+        <tbody>
+            <tr><th scope="row">Monday</th><td>Mathematics</td><td>Programming</td><td rowspan="2">Physics Lab</td><td>English</td></tr>
+            <tr><th scope="row">Tuesday</th><td>Physics</td><td>Mathematics</td><td>Web Design</td></tr>
+            <tr><th scope="row">Wednesday</th><td colspan="2">Programming Lab</td><td>Mathematics</td><td>Sports</td></tr>
+            <tr><th scope="row">Thursday</th><td>English</td><td>Physics</td><td>Programming</td><td>Web Design</td></tr>
+            <tr><th scope="row">Friday</th><td>Mathematics</td><td>Web Design</td><td colspan="2">Workshop / Activity</td></tr>
+        </tbody>
+    </table>
+</body>
+</html>
